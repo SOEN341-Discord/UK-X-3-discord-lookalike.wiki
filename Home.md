@@ -3,6 +3,8 @@
 
 Welcome to the SOEN 341 discord-lookalike wiki!
 
+Team lead: Maelys Arnaud
+
 
 
 
