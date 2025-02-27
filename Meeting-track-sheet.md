@@ -10,6 +10,9 @@
 | 8 | February 20, 10:00am | Planning new set up -- old one did not work for everyone (45 min)| Everyone |
 | 9 | February 22, 2:30pm | Summary of last meeting + Game plan for reading week (30 min)| Everyone |
 | 10 | February 23, 1:15pm | MySQL set up for everyone (20 min)| Everyone |
+| 11 | February 24, 11:45am | Pair programming team up (15-20 min)| Everyone |
+| 12 | February 25, 12:00pm | Sharing updates/problems (60 min)| Everyone |
+| 13 | February 26, 2:15pm | Helping each other (30 min)| Everyone |
 
 
 
