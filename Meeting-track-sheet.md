@@ -13,6 +13,10 @@
 | 11 | February 24, 11:45am | Pair programming team up (15-20 min)| Everyone |
 | 12 | February 25, 12:00pm | Sharing updates/problems (60 min)| Everyone |
 | 13 | February 26, 2:15pm | Helping each other (30 min)| Everyone |
+| 14 | February 27, 1:00pm | Sharing information + Cleanup Github (20 min)| Everyone |
+| 15 | February 28, 12:45pm | Brainstorming for sprint 3 (45 min)| Everyone |
+| 16 | March 1, 12:30pm | Starting to plan for sprint 3 + touch-ups (90 min)| Everyone |
+
 
 
 
