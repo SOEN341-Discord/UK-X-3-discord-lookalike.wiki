@@ -22,7 +22,7 @@
 | 20 | March 9, 12:00pm | Migration 101 (60 min)| Everyone |
 | 21 | March 11, 1:30pm | Talking about 4th feature (40 min)| Everyone |
 | 22 | March 12, 10:20am | Game plan to finish sprint 3 smoothly with midterms (45 min)| Everyone |
-| 23 | March 16, 10:00am | Big pair programming session for final touch-ups (>120 min)| Everyone |
+| 23 | March 16, 10:00am | Big pair programming session for final touch-ups (>400min)| Everyone |
 
 
 
